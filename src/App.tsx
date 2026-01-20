@@ -66,7 +66,7 @@ function App() {
       const response = await fetch(`${API_BASE_URL}/api/history?city=${encodeURIComponent(city)}`);
       const result = await response.json();
 
-      console.log("result >>>>>>", result.history)
+      //console.log("result >>>>>>", result.history)
 
       if (response.ok) {
         setHistory(result.history);
